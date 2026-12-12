@@ -18,9 +18,9 @@
 
 ## 🌐 官方站点与关联开源项目
 
-本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护（负责人：吴赐虹），是飞虹智 klAI 开源生态的一部分。
+本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护（负责人：吴赐虹），是虹启智 klAI 开源生态的一部分。
 
-- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
+- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 虹启智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html) — 全部开源项目一览
 - 📚 **AI 知识库**：[https://kb.klai.top](https://kb.klai.top) — 产品文档与智能问答（MaxKB 驱动）
 
@@ -29,11 +29,11 @@
 | 项目 | 简介 |
 |------|------|
 | [GEO-SaaS](https://github.com/wch887292/geo-saa) | AI 驱动的全域 GEO 搜索优化平台（本仓库） |
-| [飞虹智·企业AI平台](https://github.com/wch887292/fyqy-ai-agent) | 中小制造企业 AI 原生一体化管理平台 |
+| [虹启智·企业AI平台](https://github.com/wch887292/fyqy-ai-agent) | 中小制造企业 AI 原生一体化管理平台 |
 | [FyqyClaw](https://github.com/wch887292/FyqyClaw) | 全流程 AI 驱动开发工具（IDE + AI Agent） |
 | [星眠AI](https://github.com/wch887292/xmai) | 睡眠健康管理微信小程序 + 私有部署后端 |
 
-> ⭐ 如果这个项目对你有帮助，欢迎 **Star** 并分享，让更多人发现飞虹智开源生态！
+> ⭐ 如果这个项目对你有帮助，欢迎 **Star** 并分享，让更多人发现虹启智开源生态！
 
 
 ## 📚 文档导航
@@ -299,11 +299,11 @@ A: 开发模式下 RabbitMQ 已禁用（`application-dev.yml` 中配置），不
 
 ## 🤝 社区支持
 
-关注飞虹智 klAI 动态，获取最新开源项目更新与技术教程：
+关注虹启智 klAI 动态，获取最新开源项目更新与技术教程：
 
 ![社区支持二维码](https://github.com/geo-saa/releases/download/v1.0.0-community/qrcode-community.png)
 
-扫码加入 **飞虹智企微小助手**，获取：
+扫码加入 **虹启智企微小助手**，获取：
 - 技术答疑与部署指导
 - 开源项目更新通知
 - 本地化服务预约（泉州地区）

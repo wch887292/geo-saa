@@ -16,9 +16,9 @@ An AI-driven **Generative Engine Optimization (GEO)** platform that helps brands
 
 ## 🌐 Official Site & Related Open-Source Projects
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center** (Lead: Wu Cihong), part of the Feihongzhi klAI open-source ecosystem.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center** (Lead: Wu Cihong), part of the Hongqizhi klAI open-source ecosystem.
 
-- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 📚 **AI knowledge base**: [https://kb.klai.top](https://kb.klai.top) — product docs & smart Q&A (MaxKB-powered)
 
@@ -27,11 +27,11 @@ Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. �
 | Project | Description |
 |------|------|
 | [GEO-SaaS](https://github.com/wch887292/geo-saa) | AI-driven GEO search optimization platform (this repo) |
-| [Feihongzhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | AI-native integrated management platform for SME manufacturers |
+| [Hongqizhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | AI-native integrated management platform for SME manufacturers |
 | [FyqyClaw](https://github.com/wch887292/FyqyClaw) | Full-lifecycle AI-driven dev tool (IDE + AI Agent) |
 | [Xingmian AI](https://github.com/wch887292/xmai) | Sleep-health WeChat mini-program + private-deployable backend |
 
-> ⭐ If this project helps you, please **Star** and share it so more people discover the Feihongzhi open-source ecosystem!
+> ⭐ If this project helps you, please **Star** and share it so more people discover the Hongqizhi open-source ecosystem!
 
 ## 📚 Documentation
 
@@ -284,9 +284,9 @@ A: In dev mode RabbitMQ is disabled (`application-dev.yml`), no impact on normal
 
 ## 🤝 Community Support
 
-Stay tuned to Feihongzhi klAI for the latest open-source updates and tutorials.
+Stay tuned to Hongqizhi klAI for the latest open-source updates and tutorials.
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*
 
 ## Open-Source License
 

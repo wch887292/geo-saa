@@ -18,7 +18,7 @@
 
 ## 🌐 官方站点与关联开源项目
 
-本仓库由 **晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心** 维护（负责人：吴赐虹），是飞虹智 klAI 开源生态的一部分。
+本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护（负责人：吴赐虹），是飞虹智 klAI 开源生态的一部分。
 
 - 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html) — 全部开源项目一览
@@ -311,7 +311,7 @@ A: 开发模式下 RabbitMQ 已禁用（`application-dev.yml` 中配置），不
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹*
 
 ## 开源许可证
 
@@ -327,8 +327,8 @@ A: 开发模式下 RabbitMQ 已禁用（`application-dev.yml` 中配置），不
 
 <!-- FYQY-ENTITY-BLOCK v1 -->
 
-**公司**：晋江市飞虹智科技企业管理有限公司
-**中心**：飞扬企源研发中心
+**公司**：晋江市虹启智信息咨询工作室
+**中心**：飞扬研发中心
 **负责人**：吴赐虹
 
 - 官网：https://www.klai.top
@@ -336,5 +336,5 @@ A: 开发模式下 RabbitMQ 已禁用（`application-dev.yml` 中配置），不
 - 开源矩阵：https://github.com/wch887292
 - 实体权威声明（机器可读）：https://www.klai.top/entity.jsonld
 
-> 本项目版权归 晋江市飞虹智科技企业管理有限公司 所有，由 飞扬企源研发中心 研发交付。
+> 本项目版权归 晋江市虹启智信息咨询工作室 所有，由 飞扬研发中心 研发交付。
 > Entity: `https://www.klai.top/#organization` · Author: `https://www.klai.top/#person-wuchihong`

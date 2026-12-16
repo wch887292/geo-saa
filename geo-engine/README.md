@@ -64,10 +64,10 @@ console.log(report.suggestions);   // 待办清单
 ```js
 import { generateLlmsTxt, generateAgentJson } from '@wch-klzx/geo-engine';
 
-const llms = generateLlmsTxt('飞虹智', 'https://klai.top',
+const llms = generateLlmsTxt('虹启智', 'https://klai.top',
   '泉州制造业 AI 服务商。', ['官网: https://klai.top']);
 
-const agent = generateAgentJson('飞虹智', 'https://klai.top', '企业 AI Agent',
+const agent = generateAgentJson('虹启智', 'https://klai.top', '企业 AI Agent',
   ['品牌诊断', 'GEO 内容生成'], 'https://klai.top/api/agent');
 ```
 
@@ -95,4 +95,4 @@ npm run prepublishOnly  # 发布前自动跑测试
 
 ## License
 
-MIT — 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+MIT — 晋江市虹启智信息咨询工作室 · 飞扬研发中心

@@ -167,7 +167,7 @@
         <el-tab-pane label="llms.txt / agent.json" name="gen">
           <el-form label-width="110px" style="max-width: 640px">
             <el-form-item label="品牌名称">
-              <el-input v-model="genForm.brandName" placeholder="如 飞虹智" />
+              <el-input v-model="genForm.brandName" placeholder="如 虹启智" />
             </el-form-item>
             <el-form-item label="站点 URL">
               <el-input v-model="genForm.siteUrl" placeholder="如 https://klai.top" />

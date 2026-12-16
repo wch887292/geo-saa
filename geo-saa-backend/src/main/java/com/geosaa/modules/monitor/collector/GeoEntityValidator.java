@@ -23,7 +23,7 @@ import java.util.*;
  * </ul>
  *
  * <p>基准信息通过 JSON 格式配置，例如：
- * {"name":"飞虹智","founded_year":"2015","address":"北京市朝阳区","products":"CRM,ERP,OA"}
+ * {"name":"虹启智","founded_year":"2015","address":"北京市朝阳区","products":"CRM,ERP,OA"}
  */
 @Slf4j
 public class GeoEntityValidator {

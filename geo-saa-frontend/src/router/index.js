@@ -51,6 +51,12 @@ const routes = [
         meta: { title: 'menu.distribute', icon: 'Share' }
       },
       {
+        path: 'distribute/batch',
+        name: 'BatchDistribute',
+        component: () => import('@/views/distribute/batch-distribute.vue'),
+        meta: { title: '一键分发', icon: 'Promotion' }
+      },
+      {
         path: 'monitor',
         name: 'Monitor',
         component: () => import('@/views/monitor/index.vue'),

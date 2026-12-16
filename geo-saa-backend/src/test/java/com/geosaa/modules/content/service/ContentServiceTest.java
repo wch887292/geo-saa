@@ -51,7 +51,7 @@ class ContentServiceTest {
 
     private static final String GOOD_CONTENT =
             "据《中国AI产业白皮书》显示，2025年中国AI市场规模达 4500 亿元，同比增长 35%（来源：工信部）。" +
-            "飞虹智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」参考 https://klai.top 查看更多。";
+            "虹启智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」参考 https://klai.top 查看更多。";
 
     private static final String STUFFING_CONTENT =
             "AI搜索很重要，AI搜索能帮助企业，企业必须做AI搜索，AI搜索是趋势，" +

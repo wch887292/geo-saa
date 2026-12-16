@@ -94,4 +94,42 @@ class GeoDataCollectorServiceTest {
         assertEquals(0L, m.get("citationCount"));
         assertEquals(0L, m.get("sourceCitationRate"));
     }
+
+    @Test
+    void extractUrlsFindsAllHttpLinks() {
+        String text = "官网 https://www.example.com 和文档 https://docs.example.com/guide 都可以参考，"
+                + "另外 http://old.example.com 是旧站。";
+        List<String> urls = GeoDataCollectorService.extractUrls(text);
+
+        assertEquals(3, urls.size());
+        assertTrue(urls.get(0).startsWith("https://www.example.com"));
+        assertTrue(urls.get(1).startsWith("https://docs.example.com"));
+        assertTrue(urls.get(2).startsWith("http://old.example.com"));
+    }
+
+    @Test
+    void extractUrlsReturnsEmptyForNoUrl() {
+        List<String> urls = GeoDataCollectorService.extractUrls("这段文字没有任何链接");
+        assertTrue(urls.isEmpty());
+    }
+
+    @Test
+    void extractUrlsHandlesNullAndEmpty() {
+        assertTrue(GeoDataCollectorService.extractUrls(null).isEmpty());
+        assertTrue(GeoDataCollectorService.extractUrls("").isEmpty());
+    }
+
+    @Test
+    void mixedOfficialAndExternalCitationsCountedSeparately() {
+        // 回答1：官方+外链；回答2：仅外链；回答3：无链接
+        List<String> answers = List.of(
+                "品牌A 官网 https://www.example.com 同时参考 https://news.example.com",
+                "第三方报道 https://3rdparty.com/article",
+                "纯文本无链接");
+        Map<String, Long> m = GeoDataCollectorService.computeMetrics("品牌A", answers, "www.example.com");
+
+        assertEquals(1L, m.get("citationCount"));           // 官方链接出现1次
+        assertEquals(33L, m.get("sourceCitationRate"));     // 1/3 回答含官方链接
+        assertEquals(67L, m.get("externalCitationRate"));   // 2/3 回答含外链（回答1和回答2）
+    }
 }

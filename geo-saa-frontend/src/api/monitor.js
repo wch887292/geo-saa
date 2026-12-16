@@ -31,7 +31,34 @@ export function getTrend(params) {
   return request.get('/monitor/trend', { params })
 }
 
-/** 竞品对比 */
-export function getCompetitorComparison(brandName) {
+/** 竞品对比（旧接口，保留兼容） */
+export function getCompetitor(brandName) {
   return request.get('/monitor/competitor', { params: { brandName } })
+}
+
+/** ========== GEO+AAO 收录检测增强（新增） ========== */
+
+/** 获取所有支持的大模型平台列表（13个平台预设） */
+export function getAllPlatforms() {
+  return request.get('/monitor/platforms/all')
+}
+
+/** 获取当前已启用的采集平台列表 */
+export function getEnabledPlatforms() {
+  return request.get('/monitor/platforms/enabled')
+}
+
+/** 手动触发 GEO 真实数据采集 */
+export function triggerCollect() {
+  return request.post('/monitor/collect')
+}
+
+/** 手动触发竞品对标采集 */
+export function triggerCompetitorCollect() {
+  return request.post('/monitor/collect/competitors')
+}
+
+/** 获取品牌 vs 竞品对比数据（增强版，含11项指标） */
+export function getCompetitorComparison(brandName) {
+  return request.get('/monitor/competitor-comparison', { params: { brandName } })
 }

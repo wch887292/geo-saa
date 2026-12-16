@@ -74,11 +74,11 @@ class AaoEngineTest {
 
     @Test
     void llmsTxtGenerationFollowsStandardFormat() {
-        String txt = engine.generateLlmsTxt("飞虹智", "https://klai.top",
+        String txt = engine.generateLlmsTxt("虹启智", "https://klai.top",
                 "泉州制造业 AI 服务商，提供企业 AI 平台与 GEO 优化。",
                 List.of("官网: https://klai.top", "开源矩阵: https://klai.top/opensource.html"));
 
-        assertTrue(txt.startsWith("# 飞虹智"));
+        assertTrue(txt.startsWith("# 虹启智"));
         assertTrue(txt.contains("> 泉州制造业 AI 服务商"));
         assertTrue(txt.contains("## Pages"));
         assertTrue(txt.contains("- [官网](https://klai.top)"));
@@ -88,10 +88,10 @@ class AaoEngineTest {
 
     @Test
     void agentJsonGenerationValidSkeleton() {
-        String json = engine.generateAgentJson("飞虹智", "https://klai.top", "企业 AI Agent",
+        String json = engine.generateAgentJson("虹启智", "https://klai.top", "企业 AI Agent",
                 List.of("品牌诊断", "GEO 内容生成"), "https://klai.top/api/agent");
 
-        assertTrue(json.contains("\"name\": \"飞虹智\""));
+        assertTrue(json.contains("\"name\": \"虹启智\""));
         assertTrue(json.contains("\"skills\": [\"品牌诊断\", \"GEO 内容生成\"]"));
         assertTrue(json.contains("\"dispatch\": \"https://klai.top/api/agent\""));
         assertTrue(json.contains("\"@context\"") == false); // A2A AgentCard 骨架含 name/description 即可

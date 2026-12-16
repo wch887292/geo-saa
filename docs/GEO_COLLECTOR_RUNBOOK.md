@@ -15,7 +15,7 @@
 ```env
 # 采集总开关 + 待采品牌（逗号分隔，品牌名将替换进探测问题模板）
 GEO_COLLECTOR_ENABLED=true
-GEO_COLLECTOR_BRANDS=飞虹智,klai.top
+GEO_COLLECTOR_BRANDS=虹启智,klai.top
 # 每品牌探测 3 次（决定 mentionRate 分母）
 GEO_COLLECTOR_PROBES=3
 
@@ -55,7 +55,7 @@ curl -s -X POST http://127.0.0.1:8080/api/v1/monitor/collect \
 {
   "code": 200,
   "data": {
-    "飞虹智": { "written": true, "probes": 3, "successProbes": 3,
+    "虹启智": { "written": true, "probes": 3, "successProbes": 3,
                 "engines": "perplexity", "metrics": {"mentionRate": 66, "firstRecommendRate": 33, "collectionCount": 4} },
     "summary": { "date": "2026-08-14", "brands": 2, "ok": 2, "fail": 0 }
   }
@@ -70,7 +70,7 @@ curl -s -X POST http://127.0.0.1:8080/api/v1/monitor/collect \
 ## 五、验证监测端展示
 
 ```bash
-curl -s "http://127.0.0.1:8080/api/v1/monitor/core-metrics?brandName=飞虹智" \
+curl -s "http://127.0.0.1:8080/api/v1/monitor/core-metrics?brandName=虹启智" \
   -H "Authorization: Bearer $TOKEN"
 ```
 

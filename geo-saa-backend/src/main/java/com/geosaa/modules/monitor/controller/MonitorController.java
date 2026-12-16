@@ -86,11 +86,13 @@ public class MonitorController {
 
     /**
      * 获取竞品对比数据 - 带 Redis 缓存
+     * @deprecated 请使用 /competitor-comparison 接口，本接口保留用于向后兼容
      */
+    @Deprecated
     @GetMapping("/competitor")
     public Result<List<Map<String, Object>>> getCompetitor(@RequestParam(required = false) String brandName) {
-        List<Map<String, Object>> competitors = monitorService.getCompetitorComparison(brandName);
-        return Result.success(competitors);
+        // 转发到新的增强版竞品对比接口
+        return Result.success(geoDataCollectorService.getCompetitorComparison(brandName));
     }
 
     /**

@@ -17,7 +17,7 @@ class GeoContentValidatorTest {
     /** 高质量内容：统计 + 引用 + 引语 + 术语 + 权威词齐备 */
     private static final String GOOD_CONTENT =
             "据《中国AI产业白皮书》显示，2025年中国AI市场规模达 4500 亿元，同比增长 35%（来源：工信部）。" +
-            "飞虹智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」" +
+            "虹启智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」" +
             "公司采用大模型与SaaS平台技术，为制造企业提供数字化增长方案。" +
             "方案已通过第三方权威认证，数据来源于官方研究报告，符合监管要求。" +
             "参考 https://klai.top/opensource.html 查看更多开源项目。" +

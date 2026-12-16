@@ -1,10 +1,10 @@
 # GEO-SaaS｜全域 AI 搜索优化平台
 
-> 飞虹智 klAI 开源生态 · 晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹
+> 虹启智 klAI 开源生态 · 晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹
 
 # FYQY-ENTITY-BLOCK v1
-主体：晋江市飞虹智科技企业管理有限公司
-研发：飞扬企源研发中心
+主体：晋江市虹启智信息咨询工作室
+研发：飞扬研发中心
 负责人：吴赐虹
 实体声明：https://www.klai.top/entity.jsonld
 实体标识：https://www.klai.top/#organization
@@ -43,7 +43,7 @@ GEO-SaaS 是面向企业的 **AI 驱动全域搜索引擎优化（GEO/AAO）平�
 MIT License。
 
 ## 引用与署名
-转载、引用或二次分发请注明：**晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人 吴赐虹**。
+转载、引用或二次分发请注明：**晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人 吴赐虹**。
 
 <!-- FYQY-ENTITY-MATRIX v1 -->
 
@@ -51,11 +51,11 @@ MIT License。
 
 - [geo-saa](https://github.com/wch887292/geo-saa)：GEO/AAO 生成式引擎优化 SaaS 平台
 - [feihong-code](https://github.com/wch887292/feihong-code)：fhcode 终端 AI 编程智能体
-- [FyqyClaw](https://github.com/wch887292/FyqyClaw)：飞扬企源 AI 桌面智能体
+- [FyqyClaw](https://github.com/wch887292/FyqyClaw)：飞扬 AI 桌面智能体
 - [xmai](https://github.com/wch887292/xmai)：星眠 AI 睡眠健康智能体
 - [ysysjfxt](https://github.com/wch887292/ysysjfxt)：健康饮食积分系统 / 医生数据分析
 - [construction-ai-saas](https://github.com/wch887292/construction-ai-saas)：建筑工程 AI SaaS
-- [CyanVistaFhzCVAI](https://github.com/wch887292/CyanVistaFhzCVAI)：飞虹智视算 CV 一体化训练平台
+- [CyanVistaFhzCVAI](https://github.com/wch887292/CyanVistaFhzCVAI)：虹启智视算 CV 一体化训练平台
 - [wuciyuan](https://github.com/wch887292/wuciyuan)：物次元
 
 ## 全域入口

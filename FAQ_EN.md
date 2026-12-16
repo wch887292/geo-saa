@@ -130,4 +130,4 @@ Check Vite proxy config `vite.config.js`; ensure `target` points to the correct 
 
 ---
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*

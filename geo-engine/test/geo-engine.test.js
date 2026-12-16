@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { validateGeo, evaluateAao, generateLlmsTxt, generateAgentJson } from '../index.js';
 
 const GOOD = '据《中国AI产业白皮书》显示，2025年中国AI市场规模达 4500 亿元，同比增长 35%（来源：工信部）。' +
-  '飞虹智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」' +
+  '虹启智CEO吴赐虹表示：「AI搜索正在改变品牌营销方式。」' +
   '公司采用大模型与SaaS平台技术，为制造企业提供数字化增长方案。' +
   '方案已通过第三方权威认证，数据来源于官方研究报告，符合监管要求。' +
   '参考 https://klai.top/opensource.html 查看更多开源项目。' +
@@ -59,29 +59,29 @@ test('AAO: 空画像 Poor', () => {
 });
 
 test('AAO: llms.txt 格式符合 llmstxt.org', () => {
-  const txt = generateLlmsTxt('飞虹智', 'https://klai.top', '泉州制造业 AI 服务商。',
+  const txt = generateLlmsTxt('虹启智', 'https://klai.top', '泉州制造业 AI 服务商。',
     ['官网: https://klai.top', '开源矩阵: https://klai.top/opensource.html']);
-  assert.ok(txt.startsWith('# 飞虹智'));
+  assert.ok(txt.startsWith('# 虹启智'));
   assert.ok(txt.includes('## Pages'));
   assert.ok(txt.includes('- [官网](https://klai.top)'));
   assert.ok(txt.includes('## AI-friendly'));
 });
 
 test('AAO: agent.json 骨架合法', () => {
-  const json = generateAgentJson('飞虹智', 'https://klai.top', '企业 AI Agent',
+  const json = generateAgentJson('虹启智', 'https://klai.top', '企业 AI Agent',
     ['品牌诊断', 'GEO 内容生成'], 'https://klai.top/api/agent');
-  assert.ok(json.includes('"name": "飞虹智"'));
+  assert.ok(json.includes('"name": "虹启智"'));
   assert.ok(json.includes('"skills": ["品牌诊断", "GEO 内容生成"]'));
   assert.doesNotThrow(() => JSON.parse(json));
 });
 
 test('AAO: agent.json 含换行/引号/控制字符仍为合法 JSON', () => {
-  const json = generateAgentJson('飞虹智\n第二行', 'https://klai.top',
+  const json = generateAgentJson('虹启智\n第二行', 'https://klai.top',
     '描述含"引号"与\t制表与\n换行', ['技能A', '技能"B'], '/api/agent');
   // 关键：未转义时 JSON.parse 会直接抛错；修复后必须可解析且换行/引号正确往返
   assert.doesNotThrow(() => JSON.parse(json), '含特殊字符的 agent.json 必须是合法 JSON');
   const parsed = JSON.parse(json);
-  assert.equal(parsed.name, '飞虹智\n第二行', 'name 换行应正确往返');
+  assert.equal(parsed.name, '虹启智\n第二行', 'name 换行应正确往返');
   assert.equal(parsed.description, '描述含"引号"与\t制表与\n换行', 'description 引号/制表/换行应正确往返');
   assert.deepEqual(parsed.skills, ['技能A', '技能"B'], 'skills 内引号应正确转义');
 });
